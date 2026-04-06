@@ -1,0 +1,41 @@
+#sign-in{
+    display:block;
+}
+
+#createUser{
+    display:none;
+}
+
+#admin{
+    display:none;
+}
+
+#admin header{
+    position: fixed;
+    width: 100%;
+    right: 0;
+    top: 0;
+}
+
+#tenant{
+    display:none;
+}
+
+#tenant header{
+    position: fixed;
+    width: 100%;
+    right: 0;
+    top: 0;
+}
+
+#tenManPage{
+    display:none;
+}
+
+#batManPage{
+    display:none;
+}
+
+#mainManPage{
+    display:none;
+}

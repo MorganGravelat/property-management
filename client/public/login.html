@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <title>Estate Duels</title>
+        <link rel="stylesheet" href="login.css">
+        <script src="login.js"></script>
+    </head>
+
+    <body>
+        <div id="sign-in">
+            <h1>Sign In</h1>
+            <label for="inUser">Username: </label>
+            <input type="text" name="inUser" id="inUser"><br>
+            <label for="passIn">Password :</label>
+            <input type="text" name="passIn" id="passIn"><br>
+            <button onclick="logIn()">Login</button><br>
+            <button onclick="createUser()">Create User</button><br>
+        </div>
+
+        <div id="createUser">
+            <h1>Enter Your Information:</h1>
+            <label for="newUser">Username: </label>
+            <input type="text" name="newUser" id="newUser"><br>
+            <label for="newPass">Password: </label>
+            <input type="text" name="newPass" id="newPass"><br>
+            <label for="inName">Name: </label>
+            <input type="text" name="inName" id="inName"><br>
+            <label for="inEmail">Email: </label>
+            <input type="text" name="inEmail" id="inEmail"><br>
+            <label for="inPhone">Phone: </label>
+            <input type="text" name="inPhone" id="inPhone"><br>
+            <label for="accountType">Account Type:</label>
+            <button onclick="addUser()">Submit</button>
+            <button onclick="stopCreate()">Cancel</button>
+        </div>
+
+        <div id="admin">
+            <header>
+                <h1>Manager</h1>
+            </header>
+
+            <body>
+                <button onclick="tenManage()">Tenant Management</button><br>
+
+                <button onclick="batManage()">Battle Management</button><br>
+
+                <button onclick="mainManage()">Maintenance Management</button><br>
+            </body>
+        </div>
+
+        <div id="tenant">
+            <header>
+                <h1>Tenant</h1>
+            </header>
+
+            <body>
+                <button onclick="checkProp()">My Property</button><br>
+
+                <button onclick="checkPay()">Payments</button><br>
+
+                <button onclick="checkMain()">Maintenance</button><br>
+
+                <button onclick="viewProf()">My Profile</button><br>
+            </body>
+        </div>
+
+        <div id="">
+
+        </div>
+
+
+    </body>
+
+</html>
