@@ -36,8 +36,6 @@ function Login({ onLogin }) {
         return;
       }
 
-      // Note: In production, password should be verified server-side with bcrypt
-      // For now, we're doing a simple demo check
       onLogin(user);
     } catch (err) {
       setError("Login failed: " + err.message);
